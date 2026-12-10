@@ -3,7 +3,7 @@
  "package": "infino",
  "version": "1.0.0",
  "title": "مكتبة infino للغة APL",
- "description": "مكتبة infino للغة APL. كلمات عربية للغة APL تلف حزمة infino.",
+ "description": "بحث سريع داخل التخزين الكائني بأسماء عربية: المخططات والصراعات وحالات التشغيل.",
  "entry": "infino_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
